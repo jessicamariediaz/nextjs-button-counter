@@ -5,7 +5,7 @@ export default function HomePage() {
   return (
     <main style={{ padding: "2rem", fontFamily: "sans-serif" }}>
       <h1>Next.js Button Counter</h1>
-      <p>A reusable, accessible counter component demo.</p>
+      <p>A reusable, accessible counter!!! have fun....</p>
 
       <section style={{ marginTop: "2rem" }}>
         <h2>Default Counter</h2>
